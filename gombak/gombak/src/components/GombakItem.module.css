@@ -1,0 +1,20 @@
+.container {
+  padding: 15px;
+}
+
+.nev {
+  margin: 0 0 10px 0;
+}
+
+.adatok {
+  margin: 5px 0;
+}
+
+.ar {
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+img{
+    height:10rem
+}
